@@ -42,11 +42,11 @@
 
             display-name = "Lower";
             bindings = <
-&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                  &out OUT_USB  &out OUT_BLE  &trans           &trans    &trans    &bt BT_CLR_ALL
-&kp F1      &kp F2        &kp F3        &kp F4        &kp F5        &kp F6                        &kp F7        &kp F8        &kp F9           &kp F10   &kp F11   &kp F12
-&kp GRAVE   &kp EXCL      &kp AT        &kp HASH      &kp DOLLAR    &kp PRCNT                     &kp CARET     &kp AMPS      &kp KP_MULTIPLY  &kp LPAR  &kp RPAR  &kp TILDE
-&trans      &trans        &trans        &trans        &trans        &trans        &none    &none  &trans        &kp MINUS     &kp KP_PLUS      &kp LBRC  &kp RBRC  &kp PIPE
-                                        &trans        &trans        &trans        &none    &none  &trans        &trans        &trans
+&bt BT_CLR      &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3    &bt BT_SEL 4                    &out OUT_USB    &out OUT_BLE  &kp LEFT_SHIFT   &kp LEFT_SHIFT  &kp LEFT_SHIFT  &bt BT_CLR_ALL
+&kp F1          &kp F2          &kp F3          &kp F4          &kp F5          &kp F6                          &kp F7          &kp F8        &kp F9           &kp F10         &kp F11         &kp F12
+&kp GRAVE       &kp EXCL        &kp AT          &kp HASH        &kp DOLLAR      &kp PRCNT                       &kp CARET       &kp AMPS      &kp KP_MULTIPLY  &kp LPAR        &kp RPAR        &kp TILDE
+&kp LEFT_SHIFT  &kp LEFT_SHIFT  &kp LEFT_SHIFT  &kp LEFT_SHIFT  &kp LEFT_SHIFT  &kp LEFT_SHIFT  &none    &none  &kp LEFT_SHIFT  &kp MINUS     &kp KP_PLUS      &kp LBRC        &kp RBRC        &kp PIPE
+                                                &trans          &trans          &trans          &none    &none  &trans          &trans        &trans
             >;
         };
 
@@ -60,11 +60,11 @@
 
             display-name = "Raise";
             bindings = <
-&trans     &trans  &trans  &trans   &trans   &trans                   &trans       &trans     &trans     &trans    &trans     &trans
-&kp GRAVE  &kp N1  &kp N2  &kp N3   &kp N4   &kp N5                   &kp N6       &kp N7     &kp N8     &kp N9    &kp N0     &trans
-&kp F1     &kp F2  &kp F3  &kp F4   &kp F5   &kp F6                   &trans       &kp LEFT   &kp DOWN   &kp UP    &kp RIGHT  &trans
-&kp F7     &kp F8  &kp F9  &kp F10  &kp F11  &kp F12  &none    &none  &kp KP_PLUS  &kp MINUS  &kp EQUAL  &kp LBKT  &kp RBKT   &kp BSLH
-                           &trans   &trans   &trans   &none    &none  &trans       &trans     &trans
+&kp LEFT_SHIFT  &kp LEFT_SHIFT  &kp LEFT_SHIFT  &kp LEFT_SHIFT  &kp LEFT_SHIFT  &kp LEFT_SHIFT                  &kp LEFT_SHIFT  &kp LEFT_SHIFT  &kp LEFT_SHIFT  &kp LEFT_SHIFT  &kp LEFT_SHIFT  &kp LEFT_SHIFT
+&kp GRAVE       &kp N1          &kp N2          &kp N3          &kp N4          &kp N5                          &kp N6          &kp N7          &kp N8          &kp N9          &kp N0          &kp LEFT_SHIFT
+&kp F1          &kp F2          &kp F3          &kp F4          &kp F5          &kp F6                          &kp LEFT_SHIFT  &kp LEFT        &kp DOWN        &kp UP          &kp RIGHT       &kp LEFT_SHIFT
+&kp F7          &kp F8          &kp F9          &kp F10         &kp F11         &kp F12         &none    &none  &kp KP_PLUS     &kp MINUS       &kp EQUAL       &kp LBKT        &kp RBKT        &kp BSLH
+                                                &trans          &trans          &trans          &none    &none  &trans          &trans          &trans
             >;
         };
 
